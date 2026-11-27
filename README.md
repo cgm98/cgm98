@@ -16,8 +16,8 @@ Senior Software Engineer / Tech Lead — 7+ years modernizing mission-critical E
 
 <table align="center">
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=cgm98&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=3FB950&amp;text_color=C9D1D9&amp;icon_color=58A6FF" alt="GitHub public activity statistics" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cgm98&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=3FB950&amp;text_color=C9D1D9" alt="Top languages by repository" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=cgm98&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=3FB950&amp;text_color=C9D1D9&amp;icon_color=58A6FF" alt="GitHub public activity statistics" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cgm98&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=3FB950&amp;text_color=C9D1D9" alt="Top languages by repository" /></td>
   </tr>
 </table>
 <p align="center"><code>CGM98 / BUILD SYSTEMS. ENGINEER INTELLIGENCE.</code></p>
