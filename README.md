@@ -16,5 +16,4 @@
     <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cgm98&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=3FB950&amp;text_color=C9D1D9" alt="Top languages by repository" /></td>
   </tr>
 </table>
----
 <p align="center"><code>CGM98 / BUILD SYSTEMS. ENGINEER INTELLIGENCE.</code></p>
