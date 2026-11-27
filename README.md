@@ -1,6 +1,6 @@
 <sub><code>CGM98 / BACKEND &amp; APPLIED AI</code></sub>
 
-# Engineering intelligence.
+# About me
 
 Senior Software Engineer / Tech Lead — 7+ years modernizing mission-critical ERPs in production. Building **AI agents** (MCP, tool calling, RAG) into live transactional systems. Leading a team of 5.
 
@@ -12,7 +12,7 @@ Senior Software Engineer / Tech Lead — 7+ years modernizing mission-critical E
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" />
 </p>
 
-## Engineering activity
+## Activity
 
 <table align="center">
   <tr>
