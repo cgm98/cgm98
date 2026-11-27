@@ -1,5 +1,3 @@
-<sub><code>CGM98 / BACKEND &amp; APPLIED AI</code></sub>
-
 # About me
 
 Senior Software Engineer / Tech Lead — 7+ years modernizing mission-critical ERPs in production. Building **AI agents** (MCP, tool calling, RAG) into live transactional systems. Leading a team of 5.
