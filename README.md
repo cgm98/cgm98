@@ -8,8 +8,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" />
 </p>
 
-[Explore my repositories →](https://github.com/cgm98?tab=repositories)
-
 ## Engineering activity
 
 <table align="center">
@@ -18,11 +16,5 @@
     <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cgm98&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=3FB950&amp;text_color=C9D1D9" alt="Top languages by repository" /></td>
   </tr>
 </table>
-
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=cgm98&amp;hide_border=true&amp;background=0D1117&amp;ring=3FB950&amp;fire=3FB950&amp;currStreakLabel=C9D1D9" alt="Current GitHub contribution streak" /></p>
-
-[View contribution activity →](https://github.com/cgm98)
-
 ---
-
 <p align="center"><code>CGM98 / BUILD SYSTEMS. ENGINEER INTELLIGENCE.</code></p>
