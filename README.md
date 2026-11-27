@@ -1,7 +1,3 @@
-<table width="100%">
-<tr>
-<td width="60%" valign="middle">
-
 <sub><code>CGM98 / BACKEND &amp; APPLIED AI</code></sub>
 
 # Engineering intelligence.
@@ -9,15 +5,6 @@
 Senior Software Engineer / Tech Lead — 7+ years modernizing mission-critical ERPs in production. Building **AI agents** (MCP, tool calling, RAG) into live transactional systems. Leading a team of 5.
 
 **Open to remote roles.**
-
-</td>
-<td width="40%">
-
-<img src="assets/header-art.svg" width="100%" alt="Abstract surreal artwork: a warped eye/sun of concentric gradient ellipses, melting drape-like forms, impossible perspective lines and floating geometric shards, blending green and blue accents." />
-
-</td>
-</tr>
-</table>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,cs,php,python,java,nodejs,express,laravel,vuejs,react,nextjs,spring,dotnet,tailwind,docker&amp;theme=dark" alt="Languages: TypeScript, C#, PHP, Python, Java — Frameworks &amp; tools: Node.js, Express, Laravel, Vue.js, React, Next.js, Spring, .NET, Tailwind CSS, Docker" />
