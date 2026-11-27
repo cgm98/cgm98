@@ -1,15 +1,14 @@
 <p align="center">
-  <img src="assets/header.svg" alt="CGM98 — Engineering Intelligence. Senior Software Engineer / Tech Lead, 7+ years modernizing mission-critical ERPs in production, building AI agents (MCP, tool calling, RAG) for live transactional systems. Leading a team of 5." width="100%" />
+  <img src="assets/header.svg" alt="CGM98 — Engineering Intelligence. Senior Software Engineer / Tech Lead, 7+ years modernizing mission-critical ERPs in production, building AI agents (MCP, tool calling, RAG) for live transactional systems. Leading a team of 5. Open to remote roles." width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,ts,laravel,php,cs,vuejs,react,nextjs,python&amp;theme=dark" alt="Node.js, Express, TypeScript, Laravel, PHP, C#, Vue.js, React, Next.js, Python" />
+  <img src="https://skillicons.dev/icons?i=ts,cs,php,python,java,nodejs,express,laravel,vuejs,react,nextjs,spring,dotnet,tailwind,docker&amp;theme=dark" alt="Languages: TypeScript, C#, PHP, Python, Java — Frameworks &amp; tools: Node.js, Express, Laravel, Vue.js, React, Next.js, Spring, .NET, Tailwind CSS, Docker" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-0D1117?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=3FB950" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Oracle-0D1117?style=for-the-badge&amp;logo=oracle&amp;logoColor=3FB950" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Applied_AI-0D1117?style=for-the-badge&amp;logo=openai&amp;logoColor=58A6FF" alt="Applied AI: MCP, tool calling, RAG" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40" height="40" alt="SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="40" height="40" alt="Oracle" />
 </p>
 
 [Explore my repositories →](https://github.com/cgm98?tab=repositories)
