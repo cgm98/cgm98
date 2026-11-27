@@ -4,11 +4,8 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,cs,php,python,java,nodejs,express,laravel,vuejs,react,nextjs,spring,dotnet,tailwind,docker&amp;theme=dark" alt="Languages: TypeScript, C#, PHP, Python, Java — Frameworks &amp; tools: Node.js, Express, Laravel, Vue.js, React, Next.js, Spring, .NET, Tailwind CSS, Docker" />
-</p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40" height="40" alt="SQL Server" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="40" height="40" alt="Oracle" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" />
 </p>
 
 [Explore my repositories →](https://github.com/cgm98?tab=repositories)
